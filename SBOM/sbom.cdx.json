@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://gstreamer.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND LGPL-2.0-or-later AND (MIT OR LGPL-2.1-or-later) AND MPL-1.1 AND BSD-2-Clause AND BSD-3-Clause AND BSD-2-Clause-Views AND (BSD-2-Clause AND DOC) AND MIT-Festival AND (LGPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain) AND (MPL-1.1 OR LGPL-2.0-or-later OR MIT) AND BSD-3-Clause WITH AdditionRef-Dart AND MIT AND GPL-2.0-only WITH Linux-syscall-note"
+          }
+        }
+      ],
+      "name": "gstreamer1-plugins-bad-free",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gstreamer1-plugins-bad-free"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.28.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c059faed7b4af97eee9d58b3cde910701d0b6c3f44d8408c966438889309de20"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e17e101ad86586a8b9b7013df26803585e2e83cf8c9b5c9289299dda890533bf"
+        }
+      ],
+      "purl": "pkg:rpm/gstreamer1-plugins-bad-free@1.28.0-1",
+      "type": "library",
+      "version": "1.28.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32d825041e5775fc9bf9e8c38e3a5c46c1441eee67f8112572450a9c23c835f0"
+        }
+      ],
+      "name": "gst-plugins-bad-1.28.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.28.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gst-plugins-bad-1.28.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c925a89bcfc20deacf2ba07dbbbb7dbb127b0c3610c1c46f9ecf27908097a8ae"
+        }
+      ],
+      "name": "openh264-add-license-file.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free/raw/rawhide/f/openh264-add-license-file.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openh264-add-license-file.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://gstreamer.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND LGPL-2.0-or-later AND (MIT OR LGPL-2.1-or-later) AND MPL-1.1 AND BSD-2-Clause AND BSD-3-Clause AND BSD-2-Clause-Views AND (BSD-2-Clause AND DOC) AND MIT-Festival AND (LGPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain) AND (MPL-1.1 OR LGPL-2.0-or-later OR MIT) AND BSD-3-Clause WITH AdditionRef-Dart AND MIT AND GPL-2.0-only WITH Linux-syscall-note"
+          }
+        }
+      ],
+      "name": "gstreamer1-plugins-bad-free",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gstreamer1-plugins-bad-free"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.28.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c059faed7b4af97eee9d58b3cde910701d0b6c3f44d8408c966438889309de20"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e17e101ad86586a8b9b7013df26803585e2e83cf8c9b5c9289299dda890533bf"
+        }
+      ],
+      "purl": "pkg:rpm/gstreamer1-plugins-bad-free@1.28.0-1",
+      "type": "library",
+      "version": "1.28.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "gst-plugins-bad-1.28.0.tar.xz",
+      "gost12": "33cb9b73412ba3e0d92a5383027a47a811ff94764c90e4095c846e3daf8240e9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gst-plugins-bad-1.28.0.tar.xz",
+      "remote_url": "https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.28.0.tar.xz",
+      "sha256": "32d825041e5775fc9bf9e8c38e3a5c46c1441eee67f8112572450a9c23c835f0",
+      "size": 7943256,
+      "token": "https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.28.0.tar.xz",
+      "wanted": "gst-plugins-bad-1.28.0.tar.xz"
+    },
+    {
+      "dst_name": "openh264-add-license-file.patch",
+      "gost12": "c108acf0db937bc36f90d6ef4553e8c77b9262b8e2ea59ee65abb74e13676ca6",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "openh264-add-license-file.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free/raw/rawhide/f/openh264-add-license-file.patch",
+      "sha256": "c925a89bcfc20deacf2ba07dbbbb7dbb127b0c3610c1c46f9ecf27908097a8ae",
+      "size": 2169,
+      "token": "https://src.fedoraproject.org/rpms/gstreamer1-plugins-bad-free/raw/rawhide/f/openh264-add-license-file.patch",
+      "wanted": "openh264-add-license-file.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gstreamer1-plugins-bad-free",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.28.0-1",
+    "name": "gstreamer1-plugins-bad-free",
+    "release": "1",
+    "version": "1.28.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gstreamer1-plugins-bad-free.spec",
+    "gost12": "5b280c2c863258fbdcb51e9d7faaedb3a92b96e30bc2631aaf98f2a722357179",
+    "preprocessed_sha256": "3fc9cfdc42bf2d415a4cd0c206d194ffc454745aae2861c6bdcfbbcba9c35e94",
+    "sha256": "c059faed7b4af97eee9d58b3cde910701d0b6c3f44d8408c966438889309de20"
+  }
+}
